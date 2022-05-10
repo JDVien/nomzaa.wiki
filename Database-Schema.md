@@ -78,8 +78,7 @@
 |---------------|-----------|---------------------------------------------|
 | id            | integer   |                                             |
 | image         | string    | not null                                    |
-| user_id       | integer   | not null, indexed, primary key, foreign key |
 | product_id    | integer   | not null, indexed, primary key, foreign key |
 
 * `product_id` references `Products` table
-* `user_id` references `Users` table
+
